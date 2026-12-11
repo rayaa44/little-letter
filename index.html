@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Letter For You</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f8f3eb;
+    font-family: Georgia, serif;
+    color: #55443e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px 20px;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Flowers around the edges */
+.flower {
+    position: fixed;
+    font-size: clamp(24px, 4vw, 48px);
+    opacity: 0.85;
+    pointer-events: none;
+}
+
+.f1 { top: 3%; left: 5%; color: #bd7c88; }
+.f2 { top: 12%; right: 8%; color: #d5a65c; }
+.f3 { top: 32%; left: 2%; color: #a9a879; }
+.f4 { top: 48%; right: 3%; color: #c68b91; }
+.f5 { bottom: 12%; left: 7%; color: #d5a65c; }
+.f6 { bottom: 4%; right: 9%; color: #a9a879; }
+.f7 { top: 75%; left: 2%; color: #c68b91; }
+.f8 { bottom: 30%; right: 8%; color: #d5a65c; }
+.f9 { top: 2%; left: 45%; color: #a9a879; }
+.f10 { bottom: 2%; left: 42%; color: #bd7c88; }
+.f11 { top: 25%; right: 2%; color: #a9a879; }
+.f12 { bottom: 50%; left: 8%; color: #d5a65c; }
+
+/* Letter */
+.letter {
+    background: #fffdf8;
+    width: 100%;
+    max-width: 760px;
+    min-height: 650px;
+    padding: 65px 75px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 8px 35px rgba(90, 65, 45, 0.08);
+    border: 1px solid #eee4d8;
+}
+
+.small-title {
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #ad7c79;
+    margin-bottom: 18px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 36px;
+    font-weight: normal;
+    font-style: italic;
+    margin: 0 0 35px;
+}
+
+.line {
+    width: 45px;
+    height: 1px;
+    background: #c69b91;
+    margin: 0 auto 35px;
+}
+
+.note {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 2;
+    color: #65534c;
+    white-space: pre-wrap;
+}
+
+.signature {
+    margin-top: 40px;
+    text-align: right;
+    font-style: italic;
+    font-size: 19px;
+    color: #a87575;
+}
+
+@media (max-width: 600px) {
+    .letter {
+        padding: 45px 25px;
+        min-height: 600px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .note {
+        font-size: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="flower f1">✿</div>
+<div class="flower f2">✾</div>
+<div class="flower f3">❀</div>
+<div class="flower f4">✿</div>
+<div class="flower f5">✽</div>
+<div class="flower f6">❀</div>
+<div class="flower f7">✾</div>
+<div class="flower f8">✿</div>
+<div class="flower f9">❀</div>
+<div class="flower f10">✽</div>
+<div class="flower f11">✾</div>
+<div class="flower f12">✿</div>
+
+<main class="letter">
+    <div class="small-title">a little something for you</div>
+
+    <h1>For you,MY ACEE</h1>
+
+    <div class="line"></div>
+
+    <div class="note">
+Dear love,
+I know we both are desperately longing for a call to chit chat on the most random topics and giggle the whole night. But due to our poor luck rn we are not able to do so. So im just writing this small note hoping it bring a smile on ur face.
+I know i dont express myself much but the truth is meeting you was genuinely the best thing that has ever happened to me.And honestly, I don't think you realise how much happiness you bring into even my most ordinary days. I love how we can go from talking about something completely serious to the most ridiculous nonsense in a matter of seconds. Even when we're doing absolutely nothing, having you around somehow makes everything better. I hope we never run out of things to yap about because I have approximately a million more random thoughts waiting to be shared with you. And please know that no matter how many times I see you, I will probably still want more of your time.
+It feels like we're just meant to be for each other. Youre indeed the ONE person that i never get tired of talking to. Like it could be the most random thing but i would still choose to yap about it to you.All i want to say is i love you more than words can explain and if there are days when my actions dont show it perfectly, i hope this lil note reminds you that my heart has never stopped.
+i love you smm bbyy! ♡
+
+    </div>
+
+    <div class="signature">
+With love,your babby
+    </div>
+</main>
+
+</body>
+</html>
